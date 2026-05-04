@@ -1,0 +1,66 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 152,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{\n  \"tips\": [\n    \"Pass data to this widget in the default model field\",\n    \"Access data in the javascript file using the appsmith.model variable\",\n    \"Create events in the widget and trigger them in the javascript file using appsmith.triggerEvent('eventName')\",\n    \"Access data in CSS as var(--appsmith-model-{property-name})\"\n  ]\n}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    }
+  ],
+  "events": [
+    "onResetClick"
+  ],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "8drduumtv9",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 148,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 9,
+  "mobileTopRow": 118,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "originalBottomRow": 152,
+  "originalTopRow": 117,
+  "parentColumnSpace": 12.3125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "srcDoc": {
+    "css": ":root {\n  --control-bg: rgba(40, 40, 40, 0.85);\n}\n\nbody {\n  margin: 0;\n  padding: 0;\n  font-family: \"Segoe UI\", sans-serif;\n  background-color: transparent;\n}\n\n.carousel-container {\n  position: relative;\n  width: 100%;\n  height: 100vh;\n  overflow: hidden;\n  /* Added your custom background image here */\n  background-image: url(\"https://i.postimg.cc/pd3hNS3j/bg-add.webp\");\n  background-size: cover;\n  background-position: center;\n  background-repeat: no-repeat;\n}\n\n.carousel-track {\n  display: flex;\n  width: 100%;\n  height: 100%;\n  transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);\n}\n\n.slide {\n  min-width: 100%;\n  display: flex;\n  height: 100%;\n}\n\n.image-slot {\n  flex: 1;\n  /* CHANGE: 'contain' ensures the whole image is visible without being cut off */\n  background-size: contain;\n  background-position: center;\n  background-repeat: no-repeat;\n}\n\n/* Controls Styling */\n.controls-overlay {\n  position: absolute;\n  bottom: 24px;\n  left: 50%;\n  transform: translateX(-50%);\n  display: flex;\n  align-items: center;\n  background-color: var(--control-bg);\n  border-radius: 30px;\n  padding: 6px 16px;\n  color: white;\n  gap: 16px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n}\n\n.nav-btn {\n  background: none;\n  border: none;\n  color: white;\n  cursor: pointer;\n  padding: 4px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  transition: opacity 0.2s;\n  outline: none;\n}\n\n.nav-btn:hover {\n  opacity: 0.7;\n}\n\n.indicator {\n  font-size: 14px;\n  font-weight: 500;\n  letter-spacing: 1px;\n  user-select: none;\n}",
+    "html": "<div class=\"carousel-container\">\n\t<div class=\"carousel-track\" id=\"carouselTrack\">\n\n\t\t<div class=\"slide\">\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/fbDXkYJs/addon1.webp');\"></div>\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/VL4Jsv34/addon2.webp');\"></div>\n\t\t</div>\n\n\t\t<div class=\"slide\">\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/nhPM75Vt/addon3.png');\"></div>\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/rpRs9Jzt/addon4.webp');\"></div>\n\t\t</div>\n\n\t</div>\n\n\t<div class=\"controls-overlay\">\n\t\t<button class=\"nav-btn\" id=\"prevBtn\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n\t\t</button>\n\t\t<div class=\"indicator\" id=\"indicator\">1 / 2</div>\n\t\t<button class=\"nav-btn\" id=\"nextBtn\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n\t\t</button>\n\t</div>\n</div>",
+    "js": "appsmith.onReady(() => {\n  const track = document.getElementById('carouselTrack');\n  const prevBtn = document.getElementById('prevBtn');\n  const nextBtn = document.getElementById('nextBtn');\n  const indicator = document.getElementById('indicator');\n  const slides = document.querySelectorAll('.slide');\n  const totalSlides = slides.length;\n  let currentIndex = 0;\n  function updateCarousel() {\n    track.style.transform = `translateX(-${currentIndex * 100}%)`;\n    indicator.textContent = `${currentIndex + 1} / ${totalSlides}`;\n  }\n  nextBtn.addEventListener('click', () => {\n    if (currentIndex < totalSlides - 1) {\n      currentIndex++;\n    } else {\n      currentIndex = 0;\n    }\n    updateCarousel();\n  });\n  prevBtn.addEventListener('click', () => {\n    if (currentIndex > 0) {\n      currentIndex--;\n    } else {\n      currentIndex = totalSlides - 1;\n    }\n    updateCarousel();\n  });\n  updateCarousel();\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 117,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": ":root {\n\t--control-bg: rgba(40, 40, 40, 0.85); \n}\n\nbody {\n\tmargin: 0;\n\tpadding: 0;\n\tfont-family: 'Segoe UI', sans-serif;\n\tbackground-color: transparent; \n}\n\n.carousel-container {\n\tposition: relative;\n\twidth: 100%;\n\theight: 100vh;\n\toverflow: hidden;\n\t/* Added your custom background image here */\n\tbackground-image: url('https://i.postimg.cc/pd3hNS3j/bg-add.webp');\n\tbackground-size: cover;\n\tbackground-position: center;\n\tbackground-repeat: no-repeat;\n}\n\n.carousel-track {\n\tdisplay: flex;\n\twidth: 100%;\n\theight: 100%;\n\ttransition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);\n}\n\n.slide {\n\tmin-width: 100%; \n\tdisplay: flex;\n\theight: 100%;\n}\n\n.image-slot {\n\tflex: 1; \n\t/* CHANGE: 'contain' ensures the whole image is visible without being cut off */\n\tbackground-size: contain; \n\tbackground-position: center;\n\tbackground-repeat: no-repeat;\n}\n\n/* Controls Styling */\n.controls-overlay {\n\tposition: absolute;\n\tbottom: 24px;\n\tleft: 50%;\n\ttransform: translateX(-50%);\n\tdisplay: flex;\n\talign-items: center;\n\tbackground-color: var(--control-bg);\n\tborder-radius: 30px;\n\tpadding: 6px 16px;\n\tcolor: white;\n\tgap: 16px;\n\tbox-shadow: 0 4px 12px rgba(0,0,0,0.5);\n\tborder: 1px solid rgba(255,255,255,0.1);\n}\n\n.nav-btn {\n\tbackground: none;\n\tborder: none;\n\tcolor: white;\n\tcursor: pointer;\n\tpadding: 4px;\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\ttransition: opacity 0.2s;\n\toutline: none;\n}\n\n.nav-btn:hover {\n\topacity: 0.7;\n}\n\n.indicator {\n\tfont-size: 14px;\n\tfont-weight: 500;\n\tletter-spacing: 1px;\n\tuser-select: none;\n}",
+    "html": "<div class=\"carousel-container\">\n\t<div class=\"carousel-track\" id=\"carouselTrack\">\n\n\t\t<div class=\"slide\">\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/fbDXkYJs/addon1.webp');\"></div>\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/VL4Jsv34/addon2.webp');\"></div>\n\t\t</div>\n\n\t\t<div class=\"slide\">\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/nhPM75Vt/addon3.png');\"></div>\n\t\t\t<div class=\"image-slot\" style=\"background-image: url('https://i.postimg.cc/rpRs9Jzt/addon4.webp');\"></div>\n\t\t</div>\n\n\t</div>\n\n\t<div class=\"controls-overlay\">\n\t\t<button class=\"nav-btn\" id=\"prevBtn\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n\t\t</button>\n\t\t<div class=\"indicator\" id=\"indicator\">1 / 2</div>\n\t\t<button class=\"nav-btn\" id=\"nextBtn\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n\t\t</button>\n\t</div>\n</div>",
+    "js": "appsmith.onReady(() => {\n\tconst track = document.getElementById('carouselTrack');\n\tconst prevBtn = document.getElementById('prevBtn');\n\tconst nextBtn = document.getElementById('nextBtn');\n\tconst indicator = document.getElementById('indicator');\n\n\tconst slides = document.querySelectorAll('.slide');\n\tconst totalSlides = slides.length;\n\tlet currentIndex = 0;\n\n\tfunction updateCarousel() {\n\t\ttrack.style.transform = `translateX(-${currentIndex * 100}%)`;\n\t\tindicator.textContent = `${currentIndex + 1} / ${totalSlides}`;\n\t}\n\n\tnextBtn.addEventListener('click', () => {\n\t\tif (currentIndex < totalSlides - 1) {\n\t\t\tcurrentIndex++;\n\t\t} else {\n\t\t\tcurrentIndex = 0; \n\t\t}\n\t\tupdateCarousel();\n\t});\n\n\tprevBtn.addEventListener('click', () => {\n\t\tif (currentIndex > 0) {\n\t\t\tcurrentIndex--;\n\t\t} else {\n\t\t\tcurrentIndex = totalSlides - 1; \n\t\t}\n\t\tupdateCarousel();\n\t});\n\n\tupdateCarousel();\n});"
+  },
+  "version": 1,
+  "widgetId": "gr0wrtuf20",
+  "widgetName": "Custom3"
+}

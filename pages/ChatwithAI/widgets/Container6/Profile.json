@@ -1,0 +1,76 @@
+{
+  "animateLoading": true,
+  "borderRadius": "0px",
+  "bottomRow": 4,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "label"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "menuItems.menuItem1.onClick"
+    },
+    {
+      "key": "menuItems.menuItem2.onClick"
+    }
+  ],
+  "iconAlign": "left",
+  "iconName": "user",
+  "isCompact": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "5dzrcjigfn",
+  "label": "Hello {{appsmith.store.lawyerFirstName}} !",
+  "leftColumn": 45,
+  "menuColor": "#18181b",
+  "menuItems": {
+    "menuItem1": {
+      "backgroundColor": "#f4f4f5",
+      "iconAlign": "right",
+      "iconName": "bookmark",
+      "id": "menuItem1",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Your Profile",
+      "onClick": "{{navigateTo('Lawyerprofile', {}, 'SAME_WINDOW');}}",
+      "widgetId": ""
+    },
+    "menuItem2": {
+      "backgroundColor": "#fee2e2",
+      "iconAlign": "right",
+      "iconColor": "#7f1d1d",
+      "iconName": "remove",
+      "id": "menuItem2",
+      "index": 1,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Logout",
+      "onClick": "{{Logout.handleLogout();}}",
+      "widgetId": ""
+    }
+  },
+  "menuItemsSource": "STATIC",
+  "menuVariant": "PRIMARY",
+  "mobileBottomRow": 4,
+  "mobileLeftColumn": 47,
+  "mobileRightColumn": 63,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "originalBottomRow": 15,
+  "originalTopRow": 11,
+  "parentColumnSpace": 9.8125,
+  "parentId": "mubuqz05nb",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "topRow": 0,
+  "type": "MENU_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "7p3luksisb",
+  "widgetName": "Profile"
+}

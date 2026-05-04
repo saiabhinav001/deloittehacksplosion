@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 51,
+  "boxShadow": "none",
+  "defaultImage": "https://i.postimg.cc/pTfVRtkK/webimage2.webp",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "ushbwgralg",
+  "leftColumn": 2,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 36,
+  "mobileLeftColumn": 2,
+  "mobileRightColumn": 14,
+  "mobileTopRow": 24,
+  "needsErrorInfo": false,
+  "objectFit": "cover",
+  "originalBottomRow": 49,
+  "originalTopRow": 24,
+  "parentColumnSpace": 5.5732421875,
+  "parentId": "nk3vfbra0e",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 62,
+  "topRow": 26,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "rlldp0bfor",
+  "widgetName": "Image2"
+}

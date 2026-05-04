@@ -1,0 +1,56 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "",
+  "bottomRow": 90,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "fontSize"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontFamily": "Nunito Sans",
+  "fontSize": "0.9\nrem",
+  "fontStyle": "ITALIC",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "zgl3ymy328",
+  "leftColumn": 35,
+  "maxDynamicHeight": 36,
+  "minDynamicHeight": 35,
+  "minWidth": 450,
+  "mobileBottomRow": 60,
+  "mobileLeftColumn": 22,
+  "mobileRightColumn": 38,
+  "mobileTopRow": 56,
+  "needsErrorInfo": false,
+  "originalBottomRow": 90,
+  "originalTopRow": 9,
+  "overflow": "SCROLL",
+  "parentColumnSpace": 10.125,
+  "parentId": "si9un8c4vx",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "shouldScrollContents": true,
+  "shouldTruncate": false,
+  "text": "Legal research in India is heavily constrained by unstructured, lengthy court judgments that often span hundreds of pages. Lawyers spend a significant portion of their time manually extracting key information such as case issues, arguments, precedents, and judicial reasoning. This not only slows down decision-making but also leads to inconsistencies and limits the ability to analyze patterns across cases especially for independent practitioners who lack access to advanced tools.\n\nOur solution addresses this core inefficiency by introducing an Agentic AI-driven system for structured Indian case law intelligence, built using the Deloitte GenW.AI platform. Instead of relying on a single monolithic model, we adopt a multi-agent \"split-and-conquer\" architecture, where seven specialized agents independently extract distinct components of a judgment ensuring precision, modularity, and reduced error propagation.\n\nRather than relying on a single, monolithic model, our approach follows a multi-agent \"split-and-conquer\" architecture. Seven specialized agents operate independently, each focusing on extracting a specific component of a judgment. This ensures higher precision, modular processing, and significantly reduces the risk of error propagation.\n\nOur platform transforms the way lawyers interact with legal documents by converting lengthy judgments into structured, easy-to-navigate insights. Instead of spending hours reading through dense text, legal professionals can instantly access clearly organized sections such as case issues, arguments, precedents, and reasoning. \n\nThe system reduces what typically takes up to 10 hours of manual analysis into just a few minutes. Lawyers no longer need to sift through hundreds of pages to find relevant information. The intuitive interface and intelligent search capabilities enable quick comparisons across cases, helping professionals identify patterns, strengthen arguments, and make faster",
+  "textAlign": "LEFT",
+  "textColor": "#000000",
+  "topRow": 9,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "1oyqp1jex4",
+  "widgetName": "Aboutuscontent"
+}

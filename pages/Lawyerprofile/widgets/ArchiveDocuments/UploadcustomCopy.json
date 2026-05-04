@@ -1,0 +1,67 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 53,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{{ { cases: get_doc_cases.data || [] } }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "defaultModel"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    }
+  ],
+  "events": [
+    "onResetClick"
+  ],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "44cuiwfbuv",
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 36,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 6,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "parentColumnSpace": 11.23046875,
+  "parentId": "lmd3sfotoo",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 61,
+  "srcDoc": {
+    "css": ".vault-container {\n  width: 100%;\n  height: 100%;\n  background: #ffffff;\n  font-family: \"Inter\", -apple-system, sans-serif;\n  display: flex;\n  flex-direction: column;\n}\n\n.vault-header {\n  padding: 20px;\n  border-bottom: 1px solid #edf2f7;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  background: #ffffff;\n  position: sticky;\n  top: 0;\n  z-index: 10;\n}\n\n.title-section h2 {\n  margin: 0;\n  font-size: 18px;\n  color: #1a202c;\n  font-weight: 700;\n}\n\n.record-count {\n  font-size: 12px;\n  color: #718096;\n}\n\n.search-box input {\n  padding: 10px 16px;\n  border: 1px solid #e2e8f0;\n  border-radius: 8px;\n  width: 280px;\n  outline: none;\n  font-size: 14px;\n  transition: all 0.2s;\n}\n\n.search-box input:focus {\n  border-color: #0f172a;\n  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1);\n}\n\n.vault-list {\n  padding: 0 20px;\n  overflow-y: auto;\n}\n\n.vault-item {\n  display: grid;\n  grid-template-columns: 140px 1fr 120px;\n  gap: 20px;\n  padding: 20px 0;\n  border-bottom: 1px solid #f7fafc;\n  align-items: center;\n}\n\n.type-tag {\n  font-size: 11px;\n  font-weight: 700;\n  padding: 4px 12px;\n  border-radius: 6px;\n  text-transform: uppercase;\n  display: inline-block;\n  text-align: center;\n  background: #edf2f7;\n  color: #4a5568;\n}\n\n.case-title {\n  margin: 0 0 6px 0;\n  font-size: 16px;\n  color: #1a202c;\n  font-weight: 600;\n}\n\n.case-description {\n  margin: 0 0 6px 0;\n  font-size: 14px;\n  color: #4a5568;\n  line-height: 1.5;\n}\n\n.case-timestamp {\n  font-size: 12px;\n  color: #a0aec0;\n}\n\n.vault-btn {\n  background: #0f172a;\n  color: white;\n  border: none;\n  padding: 8px 16px;\n  border-radius: 6px;\n  font-size: 13px;\n  font-weight: 600;\n  cursor: pointer;\n  transition: background 0.2s;\n}\n\n.vault-btn:hover {\n  background: #334155;\n}\n\n@keyframes slideIn {\n  from {\n    opacity: 0;\n    transform: translateY(10px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n.slide-in {\n  animation: slideIn 0.4s ease forwards;\n}\n\n.loader {\n  border: 3px solid #f3f3f3;\n  border-top: 3px solid #0f172a;\n  border-radius: 50%;\n  width: 30px;\n  height: 30px;\n  animation: spin 1s linear infinite;\n  margin: 50px auto;\n}\n\n@keyframes spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState, useEffect, useMemo } from 'https://cdn.jsdelivr.net/npm/react@18.2.0/+esm';\nimport reactDom from 'https://cdn.jsdelivr.net/npm/react-dom@18.2.0/+esm';\nfunction App() {\n  const [activeCases, setActiveCases] = useState([]);\n  const [searchTerm, setSearchTerm] = useState(\"\");\n  const [isLoading, setIsLoading] = useState(true);\n  useEffect(() => {\n    const updateData = model => {\n      if (model && model.cases) {\n        setActiveCases(model.cases);\n        setIsLoading(false);\n      }\n    };\n\n    // Load initial data\n    updateData(appsmith.model);\n\n    // Listen for live updates\n    const unlisten = appsmith.onModelChange(newModel => {\n      updateData(newModel);\n    });\n    return () => unlisten && unlisten();\n  }, []);\n\n  // Search filtering logic\n  const filteredCases = useMemo(() => {\n    return activeCases.filter(c => (c.case_name || \"\").toLowerCase().includes(searchTerm.toLowerCase()));\n  }, [activeCases, searchTerm]);\n  const handleViewDocument = pdfUrl => {\n    if (pdfUrl) window.open(pdfUrl, '_blank');\n  };\n  if (isLoading) return /*#__PURE__*/React.createElement(\"div\", {\n    className: \"loader\"\n  });\n  return /*#__PURE__*/React.createElement(\"div\", {\n    className: \"vault-container\"\n  }, /*#__PURE__*/React.createElement(\"header\", {\n    className: \"vault-header\"\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    className: \"title-section\"\n  }, /*#__PURE__*/React.createElement(\"h2\", null, \"Judgment Repository\"), /*#__PURE__*/React.createElement(\"span\", {\n    className: \"record-count\"\n  }, filteredCases.length, \" Records Found\")), /*#__PURE__*/React.createElement(\"div\", {\n    className: \"search-box\"\n  }, /*#__PURE__*/React.createElement(\"input\", {\n    type: \"text\",\n    placeholder: \"Search by case name...\",\n    value: searchTerm,\n    onChange: e => setSearchTerm(e.target.value)\n  }))), /*#__PURE__*/React.createElement(\"div\", {\n    className: \"vault-list\"\n  }, filteredCases.length === 0 ? /*#__PURE__*/React.createElement(\"div\", {\n    className: \"empty-state\"\n  }, \"No matching legal records found.\") : filteredCases.map((caseItem, index) => /*#__PURE__*/React.createElement(\"div\", {\n    className: \"vault-item slide-in\",\n    key: index,\n    style: {\n      animationDelay: `${index * 0.05}s`\n    }\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    className: \"type-column\"\n  }, /*#__PURE__*/React.createElement(\"span\", {\n    className: `type-tag ${(caseItem.type_of_case_law || \"General\").toLowerCase().replace(/\\s+/g, '-')}`\n  }, caseItem.type_of_case_law || \"General\")), /*#__PURE__*/React.createElement(\"div\", {\n    className: \"details-column\"\n  }, /*#__PURE__*/React.createElement(\"h3\", {\n    className: \"case-title\"\n  }, caseItem.case_name), /*#__PURE__*/React.createElement(\"p\", {\n    className: \"case-description\"\n  }, caseItem.case_description), /*#__PURE__*/React.createElement(\"span\", {\n    className: \"case-timestamp\"\n  }, \"Uploaded: \", new Date(caseItem.uploaded_at).toLocaleDateString())), /*#__PURE__*/React.createElement(\"div\", {\n    className: \"action-column\"\n  }, /*#__PURE__*/React.createElement(\"button\", {\n    className: \"vault-btn\",\n    onClick: () => handleViewDocument(caseItem.document_url)\n  }, \"View File\"))))));\n}\n\n// THIS PART FIXES THE OREADY ERROR\nappsmith.onReady(() => {\n  reactDom.render( /*#__PURE__*/React.createElement(App, null), document.getElementById(\"root\"));\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 7,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": ".vault-container {\n\twidth: 100%;\n\theight: 100%;\n\tbackground: #ffffff;\n\tfont-family: 'Inter', -apple-system, sans-serif;\n\tdisplay: flex;\n\tflex-direction: column;\n}\n\n.vault-header {\n\tpadding: 20px;\n\tborder-bottom: 1px solid #edf2f7;\n\tdisplay: flex;\n\tjustify-content: space-between;\n\talign-items: center;\n\tbackground: #ffffff;\n\tposition: sticky;\n\ttop: 0;\n\tz-index: 10;\n}\n\n.title-section h2 {\n\tmargin: 0;\n\tfont-size: 18px;\n\tcolor: #1a202c;\n\tfont-weight: 700;\n}\n\n.record-count {\n\tfont-size: 12px;\n\tcolor: #718096;\n}\n\n.search-box input {\n\tpadding: 10px 16px;\n\tborder: 1px solid #e2e8f0;\n\tborder-radius: 8px;\n\twidth: 280px;\n\toutline: none;\n\tfont-size: 14px;\n\ttransition: all 0.2s;\n}\n\n.search-box input:focus {\n\tborder-color: #0f172a;\n\tbox-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1);\n}\n\n.vault-list {\n\tpadding: 0 20px;\n\toverflow-y: auto;\n}\n\n.vault-item {\n\tdisplay: grid;\n\tgrid-template-columns: 140px 1fr 120px;\n\tgap: 20px;\n\tpadding: 20px 0;\n\tborder-bottom: 1px solid #f7fafc;\n\talign-items: center;\n}\n\n.type-tag {\n\tfont-size: 11px;\n\tfont-weight: 700;\n\tpadding: 4px 12px;\n\tborder-radius: 6px;\n\ttext-transform: uppercase;\n\tdisplay: inline-block;\n\ttext-align: center;\n\tbackground: #edf2f7;\n\tcolor: #4a5568;\n}\n\n.case-title {\n\tmargin: 0 0 6px 0;\n\tfont-size: 16px;\n\tcolor: #1a202c;\n\tfont-weight: 600;\n}\n\n.case-description {\n\tmargin: 0 0 6px 0;\n\tfont-size: 14px;\n\tcolor: #4a5568;\n\tline-height: 1.5;\n}\n\n.case-timestamp {\n\tfont-size: 12px;\n\tcolor: #a0aec0;\n}\n\n.vault-btn {\n\tbackground: #0f172a;\n\tcolor: white;\n\tborder: none;\n\tpadding: 8px 16px;\n\tborder-radius: 6px;\n\tfont-size: 13px;\n\tfont-weight: 600;\n\tcursor: pointer;\n\ttransition: background 0.2s;\n}\n\n.vault-btn:hover {\n\tbackground: #334155;\n}\n\n@keyframes slideIn {\n\tfrom { opacity: 0; transform: translateY(10px); }\n\tto { opacity: 1; transform: translateY(0); }\n}\n\n.slide-in {\n\tanimation: slideIn 0.4s ease forwards;\n}\n\n.loader {\n\tborder: 3px solid #f3f3f3;\n\tborder-top: 3px solid #0f172a;\n\tborder-radius: 50%;\n\twidth: 30px;\n\theight: 30px;\n\tanimation: spin 1s linear infinite;\n\tmargin: 50px auto;\n}\n\n@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState, useEffect, useMemo } from 'https://cdn.jsdelivr.net/npm/react@18.2.0/+esm'\nimport reactDom from 'https://cdn.jsdelivr.net/npm/react-dom@18.2.0/+esm'\n\nfunction App() {\n\tconst [activeCases, setActiveCases] = useState([]);\n\tconst [searchTerm, setSearchTerm] = useState(\"\");\n\tconst [isLoading, setIsLoading] = useState(true);\n\n\tuseEffect(() => {\n\t\tconst updateData = (model) => {\n\t\t\tif (model && model.cases) {\n\t\t\t\tsetActiveCases(model.cases);\n\t\t\t\tsetIsLoading(false);\n\t\t\t}\n\t\t};\n\n\t\t// Load initial data\n\t\tupdateData(appsmith.model);\n\n\t\t// Listen for live updates\n\t\tconst unlisten = appsmith.onModelChange((newModel) => {\n\t\t\tupdateData(newModel);\n\t\t});\n\n\t\treturn () => unlisten && unlisten();\n\t}, []);\n\n\t// Search filtering logic\n\tconst filteredCases = useMemo(() => {\n\t\treturn activeCases.filter(c => \n\t\t\t(c.case_name || \"\").toLowerCase().includes(searchTerm.toLowerCase())\n\t\t);\n\t}, [activeCases, searchTerm]);\n\n\tconst handleViewDocument = (pdfUrl) => {\n\t\tif (pdfUrl) window.open(pdfUrl, '_blank');\n\t};\n\n\tif (isLoading) return <div className=\"loader\"></div>;\n\n\treturn (\n\t\t<div className=\"vault-container\">\n\t\t\t<header className=\"vault-header\">\n\t\t\t\t<div className=\"title-section\">\n\t\t\t\t\t<h2>Judgment Repository</h2>\n\t\t\t\t\t<span className=\"record-count\">{filteredCases.length} Records Found</span>\n\t\t\t\t</div>\n\t\t\t\t<div className=\"search-box\">\n\t\t\t\t\t<input \n\t\t\t\t\t\ttype=\"text\" \n\t\t\t\t\t\tplaceholder=\"Search by case name...\" \n\t\t\t\t\t\tvalue={searchTerm}\n\t\t\t\t\t\tonChange={(e) => setSearchTerm(e.target.value)}\n\t\t\t\t\t/>\n\t\t\t\t</div>\n\t\t\t</header>\n\n\t\t\t<div className=\"vault-list\">\n\t\t\t\t{filteredCases.length === 0 ? (\n\t\t\t\t\t<div className=\"empty-state\">No matching legal records found.</div>\n\t\t\t\t) : (\n\t\t\t\t\tfilteredCases.map((caseItem, index) => (\n\t\t\t\t\t\t<div className=\"vault-item slide-in\" key={index} style={{ animationDelay: `${index * 0.05}s` }}>\n\t\t\t\t\t\t\t<div className=\"type-column\">\n\t\t\t\t\t\t\t\t<span className={`type-tag ${(caseItem.type_of_case_law || \"General\").toLowerCase().replace(/\\s+/g, '-')}`}>\n\t\t\t\t\t\t\t\t\t{caseItem.type_of_case_law || \"General\"}\n\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div className=\"details-column\">\n\t\t\t\t\t\t\t\t<h3 className=\"case-title\">{caseItem.case_name}</h3>\n\t\t\t\t\t\t\t\t<p className=\"case-description\">{caseItem.case_description}</p>\n\t\t\t\t\t\t\t\t<span className=\"case-timestamp\">Uploaded: {new Date(caseItem.uploaded_at).toLocaleDateString()}</span>\n\t\t\t\t\t\t\t</div>\n\n\t\t\t\t\t\t\t<div className=\"action-column\">\n\t\t\t\t\t\t\t\t<button className=\"vault-btn\" onClick={() => handleViewDocument(caseItem.document_url)}>\n\t\t\t\t\t\t\t\t\tView File\n\t\t\t\t\t\t\t\t</button>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t))\n\t\t\t\t)}\n\t\t\t</div>\n\t\t</div>\n\t);\n}\n\n// THIS PART FIXES THE OREADY ERROR\nappsmith.onReady(() => {\n\treactDom.render(<App />, document.getElementById(\"root\"));\n});"
+  },
+  "version": 1,
+  "widgetId": "ib97j7qq9j",
+  "widgetName": "UploadcustomCopy"
+}

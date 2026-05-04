@@ -1,0 +1,12 @@
+UPDATE lawyersdata
+SET 
+    first_name = {{LawyerProfileWidget.model.first_name}},
+    last_name = {{LawyerProfileWidget.model.last_name}},
+    phone_number = {{LawyerProfileWidget.model.phone_number}},
+    address = {{LawyerProfileWidget.model.address}},
+    city = {{LawyerProfileWidget.model.city}},
+    state = {{LawyerProfileWidget.model.state}},
+    zip_code = {{LawyerProfileWidget.model.zip_code}},
+    firm_name = {{LawyerProfileWidget.model.firm_name}},
+    practice_area = {{LawyerProfileWidget.model.practice_area}}
+WHERE email = {{appsmith.store.lawyerEmail}};

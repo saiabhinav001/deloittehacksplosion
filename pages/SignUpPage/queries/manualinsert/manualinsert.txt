@@ -1,0 +1,5 @@
+INSERT INTO lawyersdata (first_name, last_name, email, phone_number, address, city, state, zip_code, firm_name, practice_area, bar_number)
+VALUES 
+('Arjun', 'Reddy', 'arjun.reddy@legalmail.com', '+91-9876543210', 'Banjara Hills', 'Hyderabad', 'Telangana', '500034', 'Reddy & Associates', 'Criminal Law', 'TS/1234/2020'),
+('Ananya', 'Sharma', 'ananya.s@lawcorp.in', '+91-8765432109', 'Indiranagar', 'Bangalore', 'Karnataka', '560038', 'Lex Chambers', 'Corporate Law', 'KA/5678/2019'),
+('Meera', 'Iyer', 'meera.iyer@justice.com', '+91-7654321098', 'Mylapore', 'Chennai', 'Tamil Nadu', '600004', 'Iyer Legal', 'Family Law', 'TN/9012/2021');

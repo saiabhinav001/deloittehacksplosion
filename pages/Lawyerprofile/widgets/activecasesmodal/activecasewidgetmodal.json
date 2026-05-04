@@ -1,0 +1,64 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 54,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{{\n  {\n    cases: get_active_cases.data || []\n  }\n}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "defaultModel"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [],
+  "dynamicTriggerPathList": [],
+  "events": [],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "f5wbx4qrlq",
+  "leftColumn": 0,
+  "maxDynamicHeight": 20,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 35,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 12,
+  "mobileTopRow": 5,
+  "needsErrorInfo": false,
+  "originalBottomRow": 62,
+  "originalTopRow": 14,
+  "parentColumnSpace": 9.1796875,
+  "parentId": "w4ppf4tlgc",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 62,
+  "shouldScrollContents": true,
+  "srcDoc": {
+    "css": ".app-container {\n  width: 100%;\n  height: 100%;\n  padding: 16px;\n  overflow-y: auto;\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n}\n\n.case-card {\n  background: #ffffff;\n  border: 1px solid #e2e8f0;\n  border-radius: 8px;\n  padding: 20px;\n  margin-bottom: 16px;\n  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n}\n\n.card-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: baseline;\n  margin-bottom: 8px;\n}\n\n.case-title {\n  font-size: 16px;\n  font-weight: 600;\n  color: #0f172a;\n  margin: 0;\n}\n\n.case-date {\n  font-size: 13px;\n  color: #64748b;\n}\n\n.case-desc {\n  font-size: 14px;\n  color: #475569;\n  line-height: 1.5;\n  margin-bottom: 16px;\n}\n\n.view-btn {\n  background-color: #0f172a;\n  color: white;\n  border: none;\n  border-radius: 6px;\n  padding: 8px 16px;\n  font-weight: 500;\n  cursor: pointer;\n  transition: opacity 0.2s;\n}\n\n.view-btn:hover {\n  opacity: 0.8;\n}\n\n.empty-state {\n  text-align: center;\n  padding: 40px 20px;\n  border: 2px dashed #cbd5e1;\n  border-radius: 8px;\n  color: #64748b;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState, useEffect } from 'https://cdn.jsdelivr.net/npm/react@18.2.0/+esm';\nimport reactDom from 'https://cdn.jsdelivr.net/npm/react-dom@18.2.0/+esm';\nfunction App() {\n  // 1. Set initial state based on what is currently in the model\n  const [activeCases, setActiveCases] = useState(appsmith.model && appsmith.model.cases ? appsmith.model.cases : []);\n  useEffect(() => {\n    // 2. Listen for changes. When the query finishes running, this catches the fresh data.\n    const unlisten = appsmith.onModelChange(newModel => {\n      if (newModel && newModel.cases) {\n        setActiveCases(newModel.cases);\n      }\n    });\n\n    // Clean up the listener if the component unmounts (best practice from the docs)\n    return () => {\n      if (unlisten) unlisten();\n    };\n  }, []);\n  const handleViewDocument = pdfUrl => {\n    if (pdfUrl) window.open(pdfUrl, '_blank');\n  };\n  return /*#__PURE__*/React.createElement(\"div\", {\n    className: \"app-container\"\n  }, activeCases.length === 0 ? /*#__PURE__*/React.createElement(\"div\", {\n    className: \"empty-state\"\n  }, /*#__PURE__*/React.createElement(\"h3\", null, \"No Active Cases\"), /*#__PURE__*/React.createElement(\"p\", null, \"You haven't uploaded any judgment copies yet.\")) : activeCases.map((caseItem, index) => /*#__PURE__*/React.createElement(\"div\", {\n    className: \"case-card\",\n    key: index\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    className: \"card-header\"\n  }, /*#__PURE__*/React.createElement(\"h3\", {\n    className: \"case-title\"\n  }, caseItem.case_name), /*#__PURE__*/React.createElement(\"span\", {\n    className: \"case-date\"\n  }, new Date(caseItem.uploaded_at).toLocaleDateString())), /*#__PURE__*/React.createElement(\"p\", {\n    className: \"case-desc\"\n  }, caseItem.case_description), /*#__PURE__*/React.createElement(\"button\", {\n    className: \"view-btn\",\n    onClick: () => handleViewDocument(caseItem.document_url)\n  }, \"View Document\"))));\n}\n\n// 3. CRITICAL DOCS RULE: Only render AFTER Appsmith is ready\nappsmith.onReady(() => {\n  reactDom.render( /*#__PURE__*/React.createElement(App, null), document.getElementById(\"root\"));\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 11,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": ".app-container {\n\twidth: 100%;\n\theight: 100%;\n\tpadding: 16px;\n\toverflow-y: auto;\n\tfont-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n}\n\n.case-card {\n\tbackground: #ffffff;\n\tborder: 1px solid #e2e8f0;\n\tborder-radius: 8px;\n\tpadding: 20px;\n\tmargin-bottom: 16px;\n\tbox-shadow: 0 1px 3px rgba(0,0,0,0.1);\n}\n\n.card-header {\n\tdisplay: flex;\n\tjustify-content: space-between;\n\talign-items: baseline;\n\tmargin-bottom: 8px;\n}\n\n.case-title {\n\tfont-size: 16px;\n\tfont-weight: 600;\n\tcolor: #0f172a;\n\tmargin: 0;\n}\n\n.case-date {\n\tfont-size: 13px;\n\tcolor: #64748b;\n}\n\n.case-desc {\n\tfont-size: 14px;\n\tcolor: #475569;\n\tline-height: 1.5;\n\tmargin-bottom: 16px;\n}\n\n.view-btn {\n\tbackground-color: #0f172a;\n\tcolor: white;\n\tborder: none;\n\tborder-radius: 6px;\n\tpadding: 8px 16px;\n\tfont-weight: 500;\n\tcursor: pointer;\n\ttransition: opacity 0.2s;\n}\n\n.view-btn:hover {\n\topacity: 0.8;\n}\n\n.empty-state {\n\ttext-align: center;\n\tpadding: 40px 20px;\n\tborder: 2px dashed #cbd5e1;\n\tborder-radius: 8px;\n\tcolor: #64748b;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState, useEffect } from 'https://cdn.jsdelivr.net/npm/react@18.2.0/+esm'\nimport reactDom from 'https://cdn.jsdelivr.net/npm/react-dom@18.2.0/+esm'\n\nfunction App() {\n\t// 1. Set initial state based on what is currently in the model\n\tconst [activeCases, setActiveCases] = useState(\n\t\tappsmith.model && appsmith.model.cases ? appsmith.model.cases : []\n\t);\n\n\tuseEffect(() => {\n\t\t// 2. Listen for changes. When the query finishes running, this catches the fresh data.\n\t\tconst unlisten = appsmith.onModelChange((newModel) => {\n\t\t\tif (newModel && newModel.cases) {\n\t\t\t\tsetActiveCases(newModel.cases);\n\t\t\t}\n\t\t});\n\n\t\t// Clean up the listener if the component unmounts (best practice from the docs)\n\t\treturn () => {\n\t\t\tif (unlisten) unlisten();\n\t\t};\n\t}, []);\n\n\tconst handleViewDocument = (pdfUrl) => {\n\t\tif (pdfUrl) window.open(pdfUrl, '_blank');\n\t};\n\n\treturn (\n\t\t<div className=\"app-container\">\n\t\t{activeCases.length === 0 ? (\n\t\t<div className=\"empty-state\">\n\t\t<h3>No Active Cases</h3>\n\t\t<p>You haven't uploaded any judgment copies yet.</p>\n\t\t</div>\n\t) : (\n\t\tactiveCases.map((caseItem, index) => (\n\t\t\t<div className=\"case-card\" key={index}>\n\t\t\t\t\t\t\t\t\t\t<div className=\"card-header\">\n\t\t\t\t\t\t\t\t\t\t<h3 className=\"case-title\">{caseItem.case_name}</h3>\n<span className=\"case-date\">\n\t{new Date(caseItem.uploaded_at).toLocaleDateString()}\n\t\t</span>\n</div>\n<p className=\"case-desc\">{caseItem.case_description}</p>\n<button \nclassName=\"view-btn\"\nonClick={() => handleViewDocument(caseItem.document_url)}\n\t>\n\t\tView Document\n\t\t\t</button>\n</div>\n))\n)}\n\t</div>\n);\n}\n\n// 3. CRITICAL DOCS RULE: Only render AFTER Appsmith is ready\nappsmith.onReady(() => {\n\treactDom.render(<App />, document.getElementById(\"root\"));\n});"
+  },
+  "version": 1,
+  "widgetId": "4b0f36i1np",
+  "widgetName": "activecasewidgetmodal"
+}

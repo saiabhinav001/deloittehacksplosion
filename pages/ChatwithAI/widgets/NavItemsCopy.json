@@ -1,0 +1,242 @@
+{
+  "animateLoading": true,
+  "borderRadius": "0px",
+  "bottomRow": 10,
+  "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+  "buttonVariant": "PRIMARY",
+  "childStylesheet": {
+    "button": {
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "dynamicBindingPathList": [
+    {
+      "key": "groupButtons.groupButton3.menuItems.menuItem1.backgroundColor"
+    },
+    {
+      "key": "groupButtons.groupButton3.menuItems.menuItem3.backgroundColor"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "groupButtons.groupButtonf5i385c2l8.menuItems.menuItemkedeeafh5r.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonf5i385c2l8.menuItems.menuItem09g8qoshj4.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonf5i385c2l8.menuItems.menuItemly6npbvhrt.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonf5i385c2l8.menuItems.menuItem3tz60kaeof.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton3.menuItems.menuItem1.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh6yd0obboz.menuItems.menuItemdckqvormee.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh6yd0obboz.menuItems.menuItemtpcrkoxu55.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton3.menuItems.menuItem3.onClick"
+    },
+    {
+      "key": "groupButtons.groupButton3.menuItems.menuItem2.onClick"
+    },
+    {
+      "key": "groupButtons.groupButtonh6yd0obboz.menuItems.menuItem10bq166ncm.onClick"
+    }
+  ],
+  "groupButtons": {
+    "groupButton3": {
+      "buttonColor": "#18181b",
+      "buttonType": "MENU",
+      "iconAlign": "left",
+      "iconName": "home",
+      "id": "groupButton3",
+      "index": 0,
+      "isDisabled": false,
+      "isVisible": true,
+      "label": "Home",
+      "menuItems": {
+        "menuItem1": {
+          "backgroundColor": "{{appsmith.theme.colors.backgroundColor}}",
+          "id": "menuItem1",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Dashboard",
+          "onClick": "{{navigateTo('LawyerHome', {}, 'SAME_WINDOW').then(() => {});}}",
+          "widgetId": ""
+        },
+        "menuItem2": {
+          "backgroundColor": "#FFFFFF",
+          "id": "menuItem2",
+          "index": 1,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "About Us",
+          "onClick": "{{showModal(AboutUsSection.name);}}",
+          "widgetId": ""
+        },
+        "menuItem3": {
+          "backgroundColor": "{{appsmith.theme.colors.backgroundColor}}",
+          "iconAlign": "right",
+          "iconColor": "#FFFFFF",
+          "iconName": "mobile-phone",
+          "id": "menuItem3",
+          "index": 2,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Contact / Support",
+          "onClick": "{{showModal(ContactModal.name);}}",
+          "textColor": "#18181b",
+          "widgetId": ""
+        },
+        "menuItem4ty193cf7h": {
+          "id": "menuItem4ty193cf7h",
+          "index": 4,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "FAQs",
+          "widgetId": "i4emw0al5a"
+        },
+        "menuItemv06ye65y8v": {
+          "id": "menuItemv06ye65y8v",
+          "index": 3,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Help",
+          "widgetId": "szdctpghtp"
+        }
+      },
+      "placement": "CENTER",
+      "widgetId": ""
+    },
+    "groupButtonf5i385c2l8": {
+      "buttonColor": "#18181b",
+      "buttonType": "MENU",
+      "iconAlign": "left",
+      "iconName": "book",
+      "id": "groupButtonf5i385c2l8",
+      "index": 1,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "Cases",
+      "menuItems": {
+        "menuItem09g8qoshj4": {
+          "id": "menuItem09g8qoshj4",
+          "index": 2,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Human Review",
+          "onClick": "{{showModal(HumanReview.name);}}",
+          "widgetId": "vn4smuooq6"
+        },
+        "menuItem3tz60kaeof": {
+          "id": "menuItem3tz60kaeof",
+          "index": 3,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Uploaded Documents",
+          "onClick": "{{showModal(ArchiveDocuments.name);}}",
+          "widgetId": "z5c4rnawpt"
+        },
+        "menuItemkedeeafh5r": {
+          "id": "menuItemkedeeafh5r",
+          "index": 1,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Upload Center",
+          "onClick": "{{showModal(UploadCenter.name);}}",
+          "widgetId": "pshtmgi5gk"
+        },
+        "menuItemly6npbvhrt": {
+          "id": "menuItemly6npbvhrt",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Active Cases",
+          "onClick": "{{showModal(activecasesmodal.name);}}",
+          "widgetId": "wz49q2jxnc"
+        }
+      },
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "gtx0mow84s"
+    },
+    "groupButtonh6yd0obboz": {
+      "buttonColor": "#18181b",
+      "buttonType": "MENU",
+      "iconName": "alignment-bottom",
+      "id": "groupButtonh6yd0obboz",
+      "index": 2,
+      "isDisabled": false,
+      "isSeparator": false,
+      "isVisible": true,
+      "itemType": "BUTTON",
+      "label": "AI Summarizer",
+      "menuItems": {
+        "menuItem10bq166ncm": {
+          "id": "menuItem10bq166ncm",
+          "index": 2,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Chat with AI",
+          "onClick": "{{showModal(Modal1.name);}}",
+          "widgetId": "v17khyexi7"
+        },
+        "menuItemdckqvormee": {
+          "id": "menuItemdckqvormee",
+          "index": 0,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "Compare Cases",
+          "onClick": "{{navigateTo('CompareCases', {}, 'SAME_WINDOW');}}",
+          "widgetId": "jaeulg2ea7"
+        },
+        "menuItemtpcrkoxu55": {
+          "id": "menuItemtpcrkoxu55",
+          "index": 1,
+          "isDisabled": false,
+          "isVisible": true,
+          "label": "AI Case Summarizer",
+          "onClick": "{{showModal(Aicaseanalyzer.name);}}",
+          "widgetId": "8zynzmtzuf"
+        }
+      },
+      "placement": "CENTER",
+      "variant": "filled",
+      "widgetId": "7a0ilagjk0"
+    }
+  },
+  "isCanvas": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "rjfc9qnepr",
+  "leftColumn": 0,
+  "minWidth": 450,
+  "mobileBottomRow": 23,
+  "mobileLeftColumn": 14,
+  "mobileRightColumn": 38,
+  "mobileTopRow": 19,
+  "needsErrorInfo": false,
+  "orientation": "horizontal",
+  "originalBottomRow": 11,
+  "originalTopRow": 7,
+  "parentColumnSpace": 6.84375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "topRow": 6,
+  "type": "BUTTON_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "f97qig2qx5",
+  "widgetName": "NavItemsCopy"
+}

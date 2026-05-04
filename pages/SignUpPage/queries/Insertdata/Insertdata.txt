@@ -1,0 +1,27 @@
+INSERT INTO lawyersdata (
+    first_name,
+    last_name,
+    email,
+    phone_number,
+    address,
+    city,
+    state,
+    zip_code,
+    firm_name,
+    practice_area,
+    bar_number,
+    password
+) VALUES (
+    {{signup_first_name.text}},
+    {{signup_last_name.text}},
+    {{signup_email.text}},
+    {{signup_phone.text}},
+    {{signup_address.text}},
+    {{signup_city.text}},
+    {{signup_state.text}},
+    {{signup_zip.text}},
+    {{signup_firm_name.text}},
+    {{signup_practice_area.text}},
+    {{signup_bar_number.text}},
+    {{signup_password.text}} 
+);

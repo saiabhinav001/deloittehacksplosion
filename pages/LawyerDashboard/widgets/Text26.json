@@ -1,0 +1,53 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 103,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "1rem",
+  "fontStyle": "ITALIC",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "wy10jigizo",
+  "leftColumn": 33,
+  "maxDynamicHeight": 37,
+  "minDynamicHeight": 36,
+  "minWidth": 450,
+  "mobileBottomRow": 70,
+  "mobileLeftColumn": 37,
+  "mobileRightColumn": 53,
+  "mobileTopRow": 66,
+  "needsErrorInfo": false,
+  "originalBottomRow": 103,
+  "originalTopRow": 66,
+  "overflow": "SCROLL",
+  "parentColumnSpace": 15.015625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "shouldScrollContents": true,
+  "shouldTruncate": false,
+  "text": "Active cases are displayed below, giving lawyers quick access to recently worked documents and enabling them to resume their progress without any disruption. On the GenW.ai Deloitte platform, this feature is designed to simplify case management by organizing ongoing matters in one place. Lawyers can easily track updates, review important details, and continue their work efficiently.\n\nThis structured approach reduces time spent searching for files and improves overall productivity. By keeping active cases visible and accessible, the platform ensures a smooth workflow, better focus, and consistent progress in handling legal matters with clarity and convenience. \n\nThis feature helps streamline workflows, maintain continuity, and ensure efficient case handling in a simple and organized manner.\n\nAdditionally, it supports better collaboration by keeping all relevant case information readily available, enabling faster decision-making and a more organized approach to managing multiple legal matters simultaneously.\n",
+  "textAlign": "LEFT",
+  "textColor": "#231F20",
+  "topRow": 66,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "rwyyxpngor",
+  "widgetName": "Text26"
+}

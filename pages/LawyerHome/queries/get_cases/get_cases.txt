@@ -1,0 +1,11 @@
+SELECT 
+    document_id,
+    case_name,
+    case_description,
+    type_of_case_law,
+    document_url,
+    uploaded_at
+FROM 
+    lawyers_case_documents
+ORDER BY 
+    uploaded_at DESC;

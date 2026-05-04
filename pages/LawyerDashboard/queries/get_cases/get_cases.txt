@@ -1,0 +1,13 @@
+SELECT 
+    document_id,
+    case_name,
+    case_description,
+    type_of_case_law,
+    document_url,
+    uploaded_at
+FROM 
+    lawyers_cases_documents
+WHERE 
+    lawyer_email = {{appsmith.user.email}} 
+ORDER BY 
+    uploaded_at DESC;

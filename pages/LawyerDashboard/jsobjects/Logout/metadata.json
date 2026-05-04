@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69ec6f781e540972045f2c46_b9aea66c-6d82-4568-bd6c-8b7a84e8809e",
+  "id": "LawyerDashboard_Logout",
+  "unpublishedCollection": {
+    "name": "Logout",
+    "pageId": "LawyerDashboard",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

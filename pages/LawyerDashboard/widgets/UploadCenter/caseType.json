@@ -1,0 +1,52 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowClear": false,
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 32,
+  "boxShadow": "none",
+  "defaultOptionValue": "BLUE",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [],
+  "expandAll": false,
+  "isDisabled": false,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "nbd0hl015u",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Type of Case law",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 31,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 21,
+  "mobileTopRow": 24,
+  "needsErrorInfo": false,
+  "options": "[\n  {\n    \"label\": \"Core Legal Cases\",\n    \"value\": \"CORE_LEGAL\",\n    \"children\": [\n      { \"label\": \"Civil Law\", \"value\": \"CIVIL_LAW\" },\n      { \"label\": \"Criminal Law\", \"value\": \"CRIMINAL_LAW\" },\n      { \"label\": \"Corporate & Commercial Law\", \"value\": \"CORPORATE_COMMERCIAL\" },\n      { \"label\": \"Dispute Resolution & Arbitration\", \"value\": \"DISPUTE_ARBITRATION\" },\n      { \"label\": \"Family Law\", \"value\": \"FAMILY_LAW\" },\n      { \"label\": \"Taxation Law\", \"value\": \"TAXATION_LAW\" },\n      { \"label\": \"Constitutional Law\", \"value\": \"CONSTITUTIONAL_LAW\" },\n      { \"label\": \"Intellectual Property Rights (IPR)\", \"value\": \"IPR\" },\n      { \"label\": \"Banking & Finance Law\", \"value\": \"BANKING_FINANCE\" },\n      { \"label\": \"Real Estate & Property Law\", \"value\": \"REAL_ESTATE\" },\n      { \"label\": \"Labour & Employment Law\", \"value\": \"LABOUR_EMPLOYMENT\" }\n    ]\n  },\n  {\n    \"label\": \"Specialized & Niche Cases\",\n    \"value\": \"SPECIALIZED_NICHE\",\n    \"children\": [\n      { \"label\": \"Insolvency & Bankruptcy (IBC)\", \"value\": \"INSOLVENCY_BANKRUPTCY\" },\n      { \"label\": \"Infrastructure, Projects & Energy\", \"value\": \"INFRASTRUCTURE_ENERGY\" },\n      { \"label\": \"Technology, Media & Telecommunications (TMT)\", \"value\": \"TMT_LAW\" },\n      { \"label\": \"Competition / Antitrust Law\", \"value\": \"COMPETITION_LAW\" },\n      { \"label\": \"Capital Markets & Securities Law\", \"value\": \"CAPITAL_MARKETS\" },\n      { \"label\": \"White Collar Crime & Investigations\", \"value\": \"WHITE_COLLAR_CRIME\" },\n      { \"label\": \"Environmental Law\", \"value\": \"ENVIRONMENTAL_LAW\" },\n      { \"label\": \"Immigration & Customs Law\", \"value\": \"IMMIGRATION_CUSTOMS\" },\n      { \"label\": \"Maritime & Admiralty Law\", \"value\": \"MARITIME_LAW\" },\n      { \"label\": \"Private Client Practice\", \"value\": \"PRIVATE_CLIENT\" },\n      { \"label\": \"Aviation Law\", \"value\": \"AVIATION_LAW\" },\n      { \"label\": \"Healthcare & Pharmaceuticals\", \"value\": \"HEALTHCARE_PHARMA\" },\n      { \"label\": \"Sports & Entertainment Law\", \"value\": \"SPORTS_ENTERTAINMENT\" },\n      { \"label\": \"Insurance & Reinsurance Law\", \"value\": \"INSURANCE_LAW\" }\n    ]\n  }\n]",
+  "parentColumnSpace": 9.609375,
+  "parentId": "3tiw1cy5uo",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 61,
+  "topRow": 25,
+  "type": "SINGLE_SELECT_TREE_WIDGET",
+  "version": 1,
+  "widgetId": "ie5m02aesc",
+  "widgetName": "caseType"
+}

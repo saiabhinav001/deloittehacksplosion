@@ -1,0 +1,59 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "none",
+  "bottomRow": 36,
+  "boxShadow": "none",
+  "defaultOptionValue": "GREEN",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT_WITH_LIMITS",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "db7z84u9ru",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "State Bar of Council",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 6,
+  "maxDynamicHeight": 9,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 38,
+  "mobileLeftColumn": 34,
+  "mobileRightColumn": 54,
+  "mobileTopRow": 31,
+  "needsErrorInfo": false,
+  "optionLabel": "name",
+  "optionValue": "code",
+  "originalBottomRow": 36,
+  "originalTopRow": 29,
+  "parentColumnSpace": 6.173828125,
+  "parentId": "ttw6vep7eo",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 32,
+  "serverSideFiltering": false,
+  "shouldScrollContents": true,
+  "sourceData": "[\n  { \"name\": \"Andhra Pradesh\", \"code\": \"AP\" },\n  { \"name\": \"Arunachal Pradesh\", \"code\": \"AR\" },\n  { \"name\": \"Assam\", \"code\": \"AS\" },\n  { \"name\": \"Bihar\", \"code\": \"BR\" },\n  { \"name\": \"Chhattisgarh\", \"code\": \"CG\" },\n  { \"name\": \"Goa\", \"code\": \"GA\" },\n  { \"name\": \"Gujarat\", \"code\": \"GJ\" },\n  { \"name\": \"Haryana\", \"code\": \"HR\" },\n  { \"name\": \"Himachal Pradesh\", \"code\": \"HP\" },\n  { \"name\": \"Jharkhand\", \"code\": \"JH\" },\n  { \"name\": \"Karnataka\", \"code\": \"KA\" },\n  { \"name\": \"Kerala\", \"code\": \"KL\" },\n  { \"name\": \"Madhya Pradesh\", \"code\": \"MP\" },\n  { \"name\": \"Maharashtra\", \"code\": \"MH\" },\n  { \"name\": \"Manipur\", \"code\": \"MN\" },\n  { \"name\": \"Meghalaya\", \"code\": \"ML\" },\n  { \"name\": \"Mizoram\", \"code\": \"MZ\" },\n  { \"name\": \"Nagaland\", \"code\": \"NL\" },\n  { \"name\": \"Odisha\", \"code\": \"OD\" },\n  { \"name\": \"Punjab\", \"code\": \"PB\" },\n  { \"name\": \"Rajasthan\", \"code\": \"RJ\" },\n  { \"name\": \"Sikkim\", \"code\": \"SK\" },\n  { \"name\": \"Tamil Nadu\", \"code\": \"TN\" },\n  { \"name\": \"Telangana\", \"code\": \"TS\" },\n  { \"name\": \"Tripura\", \"code\": \"TR\" },\n  { \"name\": \"Uttar Pradesh\", \"code\": \"UP\" },\n  { \"name\": \"Uttarakhand\", \"code\": \"UK\" },\n  { \"name\": \"West Bengal\", \"code\": \"WB\" }\n]",
+  "topRow": 29,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "jc9x6yglqj",
+  "widgetName": "signup_state"
+}

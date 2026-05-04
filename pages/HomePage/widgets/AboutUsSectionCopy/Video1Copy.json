@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "autoPlay": false,
+  "backgroundColor": "#000",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 45,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "1blep0egvi",
+  "leftColumn": 1,
+  "mobileBottomRow": 79,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 10,
+  "mobileTopRow": 51,
+  "needsErrorInfo": false,
+  "originalBottomRow": 45,
+  "originalTopRow": 9,
+  "parentColumnSpace": 10.125,
+  "parentId": "nme1w4xru1",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 34,
+  "topRow": 9,
+  "type": "VIDEO_WIDGET",
+  "url": "https://youtu.be/92BN4kB0dlk?si=mtlCCvX2LEiJluz-",
+  "version": 1,
+  "widgetId": "424ecu4sdd",
+  "widgetName": "Video1Copy"
+}

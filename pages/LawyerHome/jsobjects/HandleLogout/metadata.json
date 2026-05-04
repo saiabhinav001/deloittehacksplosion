@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69ec6f781e540972045f2c46_26fcc59b-a4ad-464f-b730-12a4f2a918ab",
+  "id": "LawyerHome_HandleLogout",
+  "unpublishedCollection": {
+    "name": "HandleLogout",
+    "pageId": "LawyerHome",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

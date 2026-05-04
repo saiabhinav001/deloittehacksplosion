@@ -1,0 +1,14 @@
+CREATE TABLE lawyers_case_documents (
+    document_id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
+    lawyer_email TEXT NOT NULL,         -- The connection to lawyersdata
+    case_name TEXT NOT NULL,            -- Name of the case
+    case_description TEXT,              -- Description
+    document_url TEXT NOT NULL,         -- The link to the uploaded PDF
+    uploaded_at TIMESTAMPTZ DEFAULT NOW(),
+    
+    -- This enforces the strict connection to your existing table
+    CONSTRAINT fk_lawyer_email
+        FOREIGN KEY(lawyer_email) 
+        REFERENCES lawyersdata(email)
+        ON DELETE CASCADE
+);

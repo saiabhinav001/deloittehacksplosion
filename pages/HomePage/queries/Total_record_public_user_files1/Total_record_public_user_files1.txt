@@ -1,0 +1,1 @@
+SELECT COUNT(*) from public.user_files where file_name ilike '%{{Table1.searchText}}%';

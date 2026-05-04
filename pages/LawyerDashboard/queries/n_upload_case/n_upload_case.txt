@@ -1,0 +1,13 @@
+INSERT INTO lawyers_case_documents (
+    lawyer_email,
+    case_name,
+    case_description,
+    type_of_case_law,
+    document_url
+) VALUES (
+    {{this.params.email}},
+    {{this.params.caseName}},
+    {{this.params.caseDesc}},
+    {{this.params.caseType}},
+    {{this.params.docUrl}}
+);

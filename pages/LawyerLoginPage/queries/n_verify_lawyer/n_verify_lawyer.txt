@@ -1,0 +1,5 @@
+SELECT id, first_name, last_name, email, firm_name, bar_number 
+FROM lawyersdata 
+WHERE email = {{this.params.email}} 
+AND password = {{this.params.password}}
+LIMIT 1;

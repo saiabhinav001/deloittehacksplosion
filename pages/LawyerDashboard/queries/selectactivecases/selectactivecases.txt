@@ -1,0 +1,1 @@
+SELECT * FROM lawyers_case_documents;

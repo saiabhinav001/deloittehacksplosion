@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69ec6f781e540972045f2c46_0c7e3c56-18dc-4e8e-b327-d916623acdf1",
+  "id": "LawyerDashboard_uploadcase",
+  "unpublishedCollection": {
+    "name": "uploadcase",
+    "pageId": "LawyerDashboard",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

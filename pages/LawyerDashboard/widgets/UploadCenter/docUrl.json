@@ -1,0 +1,62 @@
+{
+  "allowedFileTypes": [
+    "*"
+  ],
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 51,
+  "boxShadow": "none",
+  "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "buttonText": "Select Judgment copy",
+  "description": "",
+  "dynamicBindingPathList": [
+    {
+      "key": "buttonColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "dynamicTyping": true,
+  "fileDataType": "Base64",
+  "files": [],
+  "iconAlign": "left",
+  "iconName": "document-share",
+  "isAllowedToDownload": true,
+  "isCanvas": false,
+  "isDefaultClickDisabled": true,
+  "isDisabled": false,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "23nf08juiy",
+  "label": "Select the file of your Judgement copy",
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "maxFileSize": "10",
+  "maxNumFiles": 1,
+  "minDynamicHeight": 4,
+  "minWidth": 120,
+  "mobileBottomRow": 11,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 17,
+  "mobileTopRow": 7,
+  "needsErrorInfo": false,
+  "originalBottomRow": 41,
+  "originalTopRow": 34,
+  "parentColumnSpace": 6.9375,
+  "parentId": "3tiw1cy5uo",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 62,
+  "selectedFiles": [],
+  "tooltipIcon": "document",
+  "topRow": 34,
+  "type": "STANDARDFILEPICKER_WIDGET",
+  "version": 1,
+  "widgetId": "s8hffzy13o",
+  "widgetName": "docUrl"
+}

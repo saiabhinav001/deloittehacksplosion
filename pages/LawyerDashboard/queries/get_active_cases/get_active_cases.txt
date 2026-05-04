@@ -1,0 +1,10 @@
+SELECT 
+    case_name,
+    case_description,
+    document_url,
+    uploaded_at
+FROM lawyers_case_documents
+-- Notice the single quotes around the curly braces below!
+WHERE lawyer_email = '{{appsmith.store.lawyerEmail}}'
+ORDER BY uploaded_at DESC
+LIMIT 3;

@@ -1,0 +1,1 @@
+UPDATE public.user_files SET "file_name"= '{{Table1.updatedRow.file_name}}', "file_data"= '{{Table1.updatedRow.file_data}}', "uploaded_at"= '{{Table1.updatedRow.uploaded_at}}' WHERE "id"= {{Table1.updatedRow.id}};

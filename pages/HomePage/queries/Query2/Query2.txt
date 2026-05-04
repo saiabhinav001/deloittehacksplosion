@@ -1,0 +1,1 @@
+SELECT * FROM public."lawyers_case_documents" LIMIT 10;

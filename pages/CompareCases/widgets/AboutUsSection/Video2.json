@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "autoPlay": false,
+  "backgroundColor": "#000",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 78,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "91jv30szxl",
+  "leftColumn": 1,
+  "mobileBottomRow": 121,
+  "mobileLeftColumn": 2,
+  "mobileRightColumn": 26,
+  "mobileTopRow": 93,
+  "needsErrorInfo": false,
+  "originalBottomRow": 78,
+  "originalTopRow": 43,
+  "parentColumnSpace": 17.9375,
+  "parentId": "l9i5un6ynu",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 34,
+  "topRow": 43,
+  "type": "VIDEO_WIDGET",
+  "url": "https://youtu.be/QOrKobXd528?si=ObIfRQA0KhSbzPXR",
+  "version": 1,
+  "widgetId": "d05v3f2k6m",
+  "widgetName": "Video2"
+}

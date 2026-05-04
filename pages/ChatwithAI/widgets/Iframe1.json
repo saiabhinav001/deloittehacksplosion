@@ -1,0 +1,45 @@
+{
+  "animateLoading": true,
+  "borderColor": "{{appsmith.theme.colors.backgroundColor}}",
+  "borderOpacity": 100,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": 1,
+  "bottomRow": 81,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "borderColor"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "hkzaxsz1yj",
+  "leftColumn": 0,
+  "mobileBottomRow": 42,
+  "mobileLeftColumn": 14,
+  "mobileRightColumn": 38,
+  "mobileTopRow": 10,
+  "needsErrorInfo": false,
+  "originalBottomRow": 57,
+  "originalTopRow": 14,
+  "parentColumnSpace": 10.125,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "source": "https://agentbuilder3.ingenw-innovation-nonprod.deloitte.com/chatbot/01f7418e-7d73-4695-a9a0-9243bc475e11",
+  "topRow": 10,
+  "type": "IFRAME_WIDGET",
+  "version": 1,
+  "widgetId": "3wkfezd6q7",
+  "widgetName": "Iframe1"
+}

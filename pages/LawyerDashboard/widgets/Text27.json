@@ -1,0 +1,53 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 189,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT_WITH_LIMITS",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "1rem",
+  "fontStyle": "ITALIC",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "wy10jigizo",
+  "leftColumn": 0,
+  "maxDynamicHeight": 40,
+  "minDynamicHeight": 39,
+  "minWidth": 450,
+  "mobileBottomRow": 153,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 16,
+  "mobileTopRow": 149,
+  "needsErrorInfo": false,
+  "originalBottomRow": 189,
+  "originalTopRow": 149,
+  "overflow": "NONE",
+  "parentColumnSpace": 15.015625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 33,
+  "shouldScrollContents": true,
+  "shouldTruncate": false,
+  "text": "The Judgment copies are organized below, allowing lawyers to easily access and manage their uploaded documents in one place. On the GenW.ai Deloitte platform, users can filter files by date, search using case name, description, or case type, and quickly locate the required document. This feature ensures that important judgments are always structured and easy to retrieve.\n\nLawyers can seamlessly view, analyze, and download documents whenever needed, supporting efficient legal workflows. With advanced search and filtering options, the platform minimizes manual effort, improves document tracking, and enhances productivity by keeping all case-related judgments accessible, well-categorized, and ready for use at any time.\n\nAdditionally, users can review their activity history to track previously accessed or uploaded documents, ensuring nothing is missed. \n\nThis feature provides better transparency, helps maintain organized records, and allows lawyers to monitor their progress over time while managing legal documents with greater accuracy and confidence.\n",
+  "textAlign": "LEFT",
+  "textColor": "#231F20",
+  "topRow": 149,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "gthqrd2ztf",
+  "widgetName": "Text27"
+}

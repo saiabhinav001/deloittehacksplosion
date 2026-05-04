@@ -1,0 +1,66 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 56,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{\n  \"tips\": [\n    \"Pass data to this widget in the default model field\",\n    \"Access data in the javascript file using the appsmith.model variable\",\n    \"Create events in the widget and trigger them in the javascript file using appsmith.triggerEvent('eventName')\",\n    \"Access data in CSS as var(--appsmith-model-{property-name})\"\n  ]\n}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    }
+  ],
+  "events": [
+    "onResetClick"
+  ],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "y68598h6v6",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 202,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 11,
+  "mobileTopRow": 172,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "originalBottomRow": 56,
+  "originalTopRow": 11,
+  "parentColumnSpace": 17.9375,
+  "parentId": "ivlcm72q0w",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "srcDoc": {
+    "css": "@charset \"UTF-8\";\n#app-root {\n  padding: 20px;\n  background-color: #f8fafc;\n  font-family: \"Nunito Sans\", sans-serif;\n  min-height: 100vh;\n  box-sizing: border-box;\n}\n\n/* Header */\n#app-root .faq-header {\n  text-align: center;\n  margin-bottom: 30px;\n  color: #1e293b;\n}\n\n#app-root .faq-header h2 {\n  margin: 0;\n  font-size: 26px;\n  font-weight: 600;\n}\n\n#app-root .faq-header p {\n  color: #64748b;\n  font-size: 15px;\n  margin-top: 8px;\n}\n\n/* Wrapper */\n#app-root .faq-wrapper {\n  max-width: 800px;\n  margin: 0 auto;\n  display: flex;\n  flex-direction: column;\n  gap: 16px;\n}\n\n/* Card */\n#app-root .faq-item {\n  background-color: #ffffff;\n  border-radius: 10px;\n  border: 1px solid #e2e8f0;\n  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);\n  overflow: hidden;\n  transition: all 0.3s ease;\n}\n\n#app-root .faq-item:hover {\n  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);\n}\n\n/* Question */\n#app-root .faq-question {\n  padding: 20px;\n  font-weight: 600;\n  color: #334155;\n  cursor: pointer;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n#app-root .faq-question:hover {\n  background-color: #f1f5f9;\n}\n\n/* Icon */\n#app-root .faq-icon {\n  font-size: 22px;\n  color: #3b82f6;\n  transition: transform 0.3s ease;\n}\n\n#app-root .faq-item.active .faq-icon {\n  transform: rotate(45deg);\n}\n\n/* Answer */\n#app-root .faq-answer {\n  max-height: 0;\n  overflow: hidden;\n  padding: 0 20px;\n  color: #475569;\n  font-size: 14px;\n  line-height: 1.6;\n  font-style: italic; /* 👈 Italic applied */\n  opacity: 0;\n  transition: all 0.4s ease;\n}\n\n#app-root .faq-item.active .faq-answer {\n  max-height: 300px;\n  padding: 0 20px 20px 20px;\n  opacity: 1;\n  border-top: 1px solid #e2e8f0;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<link href=\"https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap\" rel=\"stylesheet\">\n<div id=\"root\"></div>\n",
+    "js": "appsmith.onReady(() => {\n  setTimeout(() => {\n    const existingRoot = document.getElementById(\"app-root\");\n    if (existingRoot) existingRoot.remove();\n    const faqData = [{\n      question: \"Does the app follow Ratio Decidendi and Obiter Dicta rules?\",\n      answer: \"Yes. Our multi-agent system isolates core judicial reasoning (Ratio Decidendi) from non-binding remarks (Obiter Dicta), ensuring precise legal insights.\"\n    }, {\n      question: \"Can I compare multiple legal documents?\",\n      answer: \"Yes. The platform enables fast, side-by-side comparisons across cases to identify patterns and strengthen arguments.\"\n    }, {\n      question: \"How is this different from standard AI?\",\n      answer: \"We use a multi-agent 'split-and-conquer' approach on Deloitte GenW.AI. Each agent extracts a specific component, reducing errors significantly.\"\n    }, {\n      question: \"How much time does this save?\",\n      answer: \"Legal research that takes up to 10 hours is reduced to just a few minutes using structured insights.\"\n    }, {\n      question: \"Is it useful for independent lawyers?\",\n      answer: \"Absolutely. It provides advanced AI research capabilities even for solo practitioners and small firms.\"\n    }];\n    const appRoot = document.createElement(\"div\");\n    appRoot.id = \"app-root\";\n    const container = document.createElement(\"div\");\n    container.className = \"faq-wrapper\";\n    appRoot.appendChild(container);\n    faqData.forEach(item => {\n      const faqItem = document.createElement(\"div\");\n      faqItem.className = \"faq-item\";\n      const question = document.createElement(\"div\");\n      question.className = \"faq-question\";\n      question.innerHTML = `\n        <span>${item.question}</span>\n        <span class=\"faq-icon\">+</span>\n      `;\n      const answer = document.createElement(\"div\");\n      answer.className = \"faq-answer\";\n      answer.innerHTML = `<p>${item.answer}</p>`;\n      faqItem.appendChild(question);\n      faqItem.appendChild(answer);\n      question.addEventListener(\"click\", () => {\n        document.querySelectorAll(\"#app-root .faq-item\").forEach(i => {\n          if (i !== faqItem) i.classList.remove(\"active\");\n        });\n        faqItem.classList.toggle(\"active\");\n      });\n      container.appendChild(faqItem);\n    });\n    document.body.appendChild(appRoot);\n  }, 50);\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 11,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": "#app-root {\n\tpadding: 20px;\n\tbackground-color: #f8fafc;\n\tfont-family: 'Nunito Sans', sans-serif;\n\tmin-height: 100vh;\n\tbox-sizing: border-box;\n}\n\n/* Header */\n#app-root .faq-header {\n\ttext-align: center;\n\tmargin-bottom: 30px;\n\tcolor: #1e293b;\n}\n\n#app-root .faq-header h2 {\n\tmargin: 0;\n\tfont-size: 26px;\n\tfont-weight: 600;\n}\n\n#app-root .faq-header p {\n\tcolor: #64748b;\n\tfont-size: 15px;\n\tmargin-top: 8px;\n}\n\n/* Wrapper */\n#app-root .faq-wrapper {\n\tmax-width: 800px;\n\tmargin: 0 auto;\n\tdisplay: flex;\n\tflex-direction: column;\n\tgap: 16px;\n}\n\n/* Card */\n#app-root .faq-item {\n\tbackground-color: #ffffff;\n\tborder-radius: 10px;\n\tborder: 1px solid #e2e8f0;\n\tbox-shadow: 0 4px 10px rgba(0,0,0,0.05);\n\toverflow: hidden;\n\ttransition: all 0.3s ease;\n}\n\n#app-root .faq-item:hover {\n\tbox-shadow: 0 12px 20px rgba(0,0,0,0.08);\n}\n\n/* Question */\n#app-root .faq-question {\n\tpadding: 20px;\n\tfont-weight: 600;\n\tcolor: #334155;\n\tcursor: pointer;\n\tdisplay: flex;\n\tjustify-content: space-between;\n\talign-items: center;\n}\n\n#app-root .faq-question:hover {\n\tbackground-color: #f1f5f9;\n}\n\n/* Icon */\n#app-root .faq-icon {\n\tfont-size: 22px;\n\tcolor: #3b82f6;\n\ttransition: transform 0.3s ease;\n}\n\n#app-root .faq-item.active .faq-icon {\n\ttransform: rotate(45deg);\n}\n\n/* Answer */\n#app-root .faq-answer {\n\tmax-height: 0;\n\toverflow: hidden;\n\tpadding: 0 20px;\n\tcolor: #475569;\n\tfont-size: 14px;\n\tline-height: 1.6;\n\tfont-style: italic; /* 👈 Italic applied */\n\topacity: 0;\n\ttransition: all 0.4s ease;\n}\n\n#app-root .faq-item.active .faq-answer {\n\tmax-height: 300px;\n\tpadding: 0 20px 20px 20px;\n\topacity: 1;\n\tborder-top: 1px solid #e2e8f0;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<link href=\"https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap\" rel=\"stylesheet\">\n<div id=\"root\"></div>\n",
+    "js": "appsmith.onReady(() => {\n\tsetTimeout(() => {\n\n\t\tconst existingRoot = document.getElementById(\"app-root\");\n\t\tif (existingRoot) existingRoot.remove();\n\n\t\tconst faqData = [\n\t\t\t{\n\t\t\t\tquestion: \"Does the app follow Ratio Decidendi and Obiter Dicta rules?\",\n\t\t\t\tanswer: \"Yes. Our multi-agent system isolates core judicial reasoning (Ratio Decidendi) from non-binding remarks (Obiter Dicta), ensuring precise legal insights.\"\n\t\t\t},\n\t\t\t{\n\t\t\t\tquestion: \"Can I compare multiple legal documents?\",\n\t\t\t\tanswer: \"Yes. The platform enables fast, side-by-side comparisons across cases to identify patterns and strengthen arguments.\"\n\t\t\t},\n\t\t\t{\n\t\t\t\tquestion: \"How is this different from standard AI?\",\n\t\t\t\tanswer: \"We use a multi-agent 'split-and-conquer' approach on Deloitte GenW.AI. Each agent extracts a specific component, reducing errors significantly.\"\n\t\t\t},\n\t\t\t{\n\t\t\t\tquestion: \"How much time does this save?\",\n\t\t\t\tanswer: \"Legal research that takes up to 10 hours is reduced to just a few minutes using structured insights.\"\n\t\t\t},\n\t\t\t{\n\t\t\t\tquestion: \"Is it useful for independent lawyers?\",\n\t\t\t\tanswer: \"Absolutely. It provides advanced AI research capabilities even for solo practitioners and small firms.\"\n\t\t\t}\n\t\t];\n\n\t\tconst appRoot = document.createElement(\"div\");\n\t\tappRoot.id = \"app-root\";\n\n\t\tconst container = document.createElement(\"div\");\n\t\tcontainer.className = \"faq-wrapper\";\n\t\tappRoot.appendChild(container);\n\n\t\tfaqData.forEach((item) => {\n\t\t\tconst faqItem = document.createElement(\"div\");\n\t\t\tfaqItem.className = \"faq-item\";\n\n\t\t\tconst question = document.createElement(\"div\");\n\t\t\tquestion.className = \"faq-question\";\n\t\t\tquestion.innerHTML = `\n        <span>${item.question}</span>\n        <span class=\"faq-icon\">+</span>\n      `;\n\n\t\t\tconst answer = document.createElement(\"div\");\n\t\t\tanswer.className = \"faq-answer\";\n\t\t\tanswer.innerHTML = `<p>${item.answer}</p>`;\n\n\t\t\tfaqItem.appendChild(question);\n\t\t\tfaqItem.appendChild(answer);\n\n\t\t\tquestion.addEventListener(\"click\", () => {\n\t\t\t\tdocument.querySelectorAll(\"#app-root .faq-item\").forEach(i => {\n\t\t\t\t\tif (i !== faqItem) i.classList.remove(\"active\");\n\t\t\t\t});\n\t\t\t\tfaqItem.classList.toggle(\"active\");\n\t\t\t});\n\n\t\t\tcontainer.appendChild(faqItem);\n\t\t});\n\n\t\tdocument.body.appendChild(appRoot);\n\n\t}, 50);\n});"
+  },
+  "version": 1,
+  "widgetId": "svc4sx3gf3",
+  "widgetName": "Custom1Copy"
+}

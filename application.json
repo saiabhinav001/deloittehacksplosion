@@ -1,0 +1,78 @@
+{
+  "appIsExample": false,
+  "appLayout": {
+    "type": "TABLET"
+  },
+  "applicationDetail": {
+    "appPositioning": {
+      "type": "FIXED"
+    },
+    "navigationSetting": {},
+    "themeSetting": {
+      "appMaxWidth": "LARGE",
+      "density": 1.0,
+      "sizing": 1.0
+    }
+  },
+  "applicationVersion": 2,
+  "collapseInvisibleWidgets": true,
+  "color": "#E7E89F",
+  "evaluationVersion": 2,
+  "icon": "money",
+  "pages": [
+    {
+      "id": "HomePage",
+      "isDefault": true
+    },
+    {
+      "id": "SignUpPage",
+      "isDefault": false
+    },
+    {
+      "id": "LawyerLoginPage",
+      "isDefault": false
+    },
+    {
+      "id": "LawyerDashboard",
+      "isDefault": false
+    },
+    {
+      "id": "Lawyerprofile",
+      "isDefault": false
+    },
+    {
+      "id": "LawyerHome",
+      "isDefault": false
+    },
+    {
+      "id": "ChatwithAI",
+      "isDefault": false
+    },
+    {
+      "id": "CaseViewer",
+      "isDefault": false
+    },
+    {
+      "id": "CompareCases",
+      "isDefault": false
+    },
+    {
+      "id": "OTPVerification",
+      "isDefault": false
+    }
+  ],
+  "unpublishedAppLayout": {
+    "type": "TABLET"
+  },
+  "unpublishedApplicationDetail": {
+    "appPositioning": {
+      "type": "FIXED"
+    },
+    "navigationSetting": {},
+    "themeSetting": {
+      "appMaxWidth": "LARGE",
+      "density": 1.0,
+      "sizing": 1.0
+    }
+  }
+}
